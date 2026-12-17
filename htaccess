@@ -1,0 +1,8 @@
+Options -Indexes
+DirectoryIndex index.php
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(?:index\.php)?$ public/index.php [END]
+    RewriteRule ^((?:article|converter|currency|exchanges|history|news|rates)\.php|assets/.+)$ public/$1 [END]
+</IfModule>
